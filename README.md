@@ -111,7 +111,7 @@ uv run pytest
 
 The frontmatter at the top of this README configures a Gradio Space. Create a Space from this
 repository and add `OPENAI_API_KEY`, `TAVILY_API_KEY` (and the email settings, or `USE_EMAIL=false`)
-as Space secrets.
+as Space secret.
 
 ## Project structure
 
